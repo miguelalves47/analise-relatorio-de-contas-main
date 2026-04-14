@@ -1,0 +1,49 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      - NUXT_SESSION_PASSWORD=${NUXT_SESSION_PASSWORD:-local-dev-session-password-at-least-32-characters-long}
+      - NUXT_OPENAI_API_KEY=${NUXT_OPENAI_API_KEY:-}
+      - NUXT_PDF_RENDERER_URL=http://pdf-renderer:8081
+      - NUXT_DOCLING_PARSER_URL=http://docling-parser:8082
+    depends_on:
+      pdf-renderer:
+        condition: service_healthy
+      docling-parser:
+        condition: service_healthy
+
+  pdf-renderer:
+    build:
+      context: ./services/pdf-renderer
+      dockerfile: Dockerfile
+    ports:
+      - "8081:8081"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8081/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+
+  docling-parser:
+    build:
+      context: ./services/docling-parser
+      dockerfile: Dockerfile
+    ports:
+      - "8082:8082"
+    environment:
+      - TESSDATA_PREFIX=/usr/share/tesseract-ocr/5/tessdata
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8082/health"]
+      interval: 15s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+    deploy:
+      resources:
+        limits:
+          memory: 4G

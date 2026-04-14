@@ -1,0 +1,577 @@
+{
+  "meta": {
+    "company": "PAINEL 2000 - Sociedade Industrial de Painéis, Lda.",
+    "report_title": "Relatório e Contas 2024",
+    "fiscal_years": [
+      "2024",
+      "2023"
+    ],
+    "currency": "EUR",
+    "unit_source": "units",
+    "unit_normalized_to_eur": true,
+    "source_file_name": "Relatorio contas Painel 2024.pdf",
+    "extraction_timestamp": "2026-03-09T14:38:17Z"
+  },
+  "policy": {
+    "multi_year_mode": true,
+    "period_label_strategy": "year",
+    "interest_income_dedup_strategy": "auto",
+    "include_subsidios_in_revenues": false,
+    "tolerance": 0.01,
+    "unit_normalization": "eur"
+  },
+  "pl": [
+    {
+      "period_key": "2024",
+      "period_label": "31-12-2024",
+      "lines": {
+        "REVENUES": 49481903.72,
+        "COST_OF_GOODS_SOLD": 39952065.58,
+        "SGA": 6395084.56,
+        "OTHER": 1266852.4,
+        "DEPRECIATION": 1067496.3,
+        "INTEREST_EXPENSES": 2102265.57,
+        "INTEREST_INCOME": 0.0,
+        "PROVISION_FOR_TAXES": 73350.67
+      },
+      "net_income_calc": 1158493.44,
+      "net_income_reported": 1075604.93,
+      "checks": {
+        "net_income_matches_reported": false,
+        "net_income_diff_abs": 82888.51
+      }
+    },
+    {
+      "period_key": "2023",
+      "period_label": "31-12-2023",
+      "lines": {
+        "REVENUES": 56164076.3,
+        "COST_OF_GOODS_SOLD": 47138194.0,
+        "SGA": 5968486.29,
+        "OTHER": 1384802.46,
+        "DEPRECIATION": 1037543.38,
+        "INTEREST_EXPENSES": 1826003.55,
+        "INTEREST_INCOME": 0.0,
+        "PROVISION_FOR_TAXES": 169633.69
+      },
+      "net_income_calc": 1409017.85,
+      "net_income_reported": 1513802.18,
+      "checks": {
+        "net_income_matches_reported": false,
+        "net_income_diff_abs": 104784.33
+      }
+    }
+  ],
+  "bs": [
+    {
+      "period_key": "2024",
+      "period_label": "31-12-2024",
+      "assets": {
+        "CASH": 262465.36,
+        "ACCOUNTS_RECEIVABLE": 28713675.06,
+        "INVENTORIES": 18424399.1,
+        "PROPERTY_PLANTS_AND_EQUIPMENT": 23219267.31
+      },
+      "total_assets_calc": 70619806.83,
+      "liabilities": {
+        "ACCOUNTS_PAYABLE": 12416668.5,
+        "REVOLVING_CREDIT_LINE": 26086465.86,
+        "LONG_TERM_DEBTS": 3181404.15
+      },
+      "total_liabilities_calc": 41684538.51,
+      "equity": {
+        "COMMON_EQUITY": 20000000.0,
+        "RETAINED_EARNINGS": 8935268.32
+      },
+      "total_equity_calc": 28935268.32,
+      "checks": {
+        "assets_equals_liabilities_plus_equity": true,
+        "diff_abs": 0.0
+      }
+    },
+    {
+      "period_key": "2023",
+      "period_label": "31-12-2023",
+      "assets": {
+        "CASH": 761781.59,
+        "ACCOUNTS_RECEIVABLE": 30395173.66,
+        "INVENTORIES": 20412252.11,
+        "PROPERTY_PLANTS_AND_EQUIPMENT": 19677428.62
+      },
+      "total_assets_calc": 71246635.98,
+      "liabilities": {
+        "ACCOUNTS_PAYABLE": 12178119.04,
+        "REVOLVING_CREDIT_LINE": 28914543.48,
+        "LONG_TERM_DEBTS": 2966730.48
+      },
+      "total_liabilities_calc": 44059393.0,
+      "equity": {
+        "COMMON_EQUITY": 20000000.0,
+        "RETAINED_EARNINGS": 7187242.98
+      },
+      "total_equity_calc": 27187242.98,
+      "checks": {
+        "assets_equals_liabilities_plus_equity": true,
+        "diff_abs": 0.0
+      }
+    }
+  ],
+  "provenance": [
+    {
+      "statement": "PL",
+      "period_key": "2024",
+      "field": "REVENUES",
+      "source": {
+        "page": 14,
+        "heading": "Demonstração Individual dos Resultados por Naturezas",
+        "row_label": "Vendas e Serviços Prestados; Subsidios à Exploração; Ganhos/Perdas imputados; Variação nos inventários",
+        "column_label": "2024",
+        "raw_value_text": null
+      },
+      "confidence": 0.9
+    },
+    {
+      "statement": "PL",
+      "period_key": "2024",
+      "field": "COST_OF_GOODS_SOLD",
+      "source": {
+        "page": 14,
+        "heading": "Demonstração Individual dos Resultados por Naturezas",
+        "row_label": "Custo das Mercadorias Vendidas e das Matérias Consumidas",
+        "column_label": "2024",
+        "raw_value_text": null
+      },
+      "confidence": 0.9
+    },
+    {
+      "statement": "PL",
+      "period_key": "2024",
+      "field": "SGA",
+      "source": {
+        "page": 14,
+        "heading": "Demonstração Individual dos Resultados por Naturezas",
+        "row_label": "Fornecimento e serviços externos; Gastos com o Pessoal",
+        "column_label": "2024",
+        "raw_value_text": null
+      },
+      "confidence": 0.9
+    },
+    {
+      "statement": "PL",
+      "period_key": "2024",
+      "field": "OTHER",
+      "source": {
+        "page": 14,
+        "heading": "Demonstração Individual dos Resultados por Naturezas",
+        "row_label": "Outros rendimentos; Outros gastos; Provisões; Imparidades (Inventários, Dívidas)",
+        "column_label": "2024",
+        "raw_value_text": null
+      },
+      "confidence": 0.9
+    },
+    {
+      "statement": "PL",
+      "period_key": "2024",
+      "field": "DEPRECIATION",
+      "source": {
+        "page": 14,
+        "heading": "Demonstração Individual dos Resultados por Naturezas",
+        "row_label": "Gastos/Reversões de depreciação e de amortização",
+        "column_label": "2024",
+        "raw_value_text": null
+      },
+      "confidence": 0.9
+    },
+    {
+      "statement": "PL",
+      "period_key": "2024",
+      "field": "INTEREST_EXPENSES",
+      "source": {
+        "page": 14,
+        "heading": "Demonstração Individual dos Resultados por Naturezas",
+        "row_label": "Juros e gastos similares suportados",
+        "column_label": "2024",
+        "raw_value_text": null
+      },
+      "confidence": 0.9
+    },
+    {
+      "statement": "PL",
+      "period_key": "2024",
+      "field": "INTEREST_INCOME",
+      "source": {
+        "page": 14,
+        "heading": "Demonstração Individual dos Resultados por Naturezas",
+        "row_label": "Juros e rendimentos similares obtidos",
+        "column_label": "2024",
+        "raw_value_text": null
+      },
+      "confidence": 0.9
+    },
+    {
+      "statement": "PL",
+      "period_key": "2024",
+      "field": "PROVISION_FOR_TAXES",
+      "source": {
+        "page": 14,
+        "heading": "Demonstração Individual dos Resultados por Naturezas",
+        "row_label": "Imposto sobre o rendimento do período",
+        "column_label": "2024",
+        "raw_value_text": null
+      },
+      "confidence": 0.9
+    },
+    {
+      "statement": "PL",
+      "period_key": "2023",
+      "field": "REVENUES",
+      "source": {
+        "page": 14,
+        "heading": "Demonstração Individual dos Resultados por Naturezas",
+        "row_label": "Vendas e Serviços Prestados; Subsidios à Exploração; Ganhos/Perdas imputados; Variação nos inventários",
+        "column_label": "2023",
+        "raw_value_text": null
+      },
+      "confidence": 0.9
+    },
+    {
+      "statement": "PL",
+      "period_key": "2023",
+      "field": "COST_OF_GOODS_SOLD",
+      "source": {
+        "page": 14,
+        "heading": "Demonstração Individual dos Resultados por Naturezas",
+        "row_label": "Custo das Mercadorias Vendidas e das Matérias Consumidas",
+        "column_label": "2023",
+        "raw_value_text": null
+      },
+      "confidence": 0.9
+    },
+    {
+      "statement": "PL",
+      "period_key": "2023",
+      "field": "SGA",
+      "source": {
+        "page": 14,
+        "heading": "Demonstração Individual dos Resultados por Naturezas",
+        "row_label": "Fornecimento e serviços externos; Gastos com o Pessoal",
+        "column_label": "2023",
+        "raw_value_text": null
+      },
+      "confidence": 0.9
+    },
+    {
+      "statement": "PL",
+      "period_key": "2023",
+      "field": "OTHER",
+      "source": {
+        "page": 14,
+        "heading": "Demonstração Individual dos Resultados por Naturezas",
+        "row_label": "Outros rendimentos; Outros gastos; Provisões; Imparidades (Inventários, Dívidas)",
+        "column_label": "2023",
+        "raw_value_text": null
+      },
+      "confidence": 0.9
+    },
+    {
+      "statement": "PL",
+      "period_key": "2023",
+      "field": "DEPRECIATION",
+      "source": {
+        "page": 14,
+        "heading": "Demonstração Individual dos Resultados por Naturezas",
+        "row_label": "Gastos/Reversões de depreciação e de amortização",
+        "column_label": "2023",
+        "raw_value_text": null
+      },
+      "confidence": 0.9
+    },
+    {
+      "statement": "PL",
+      "period_key": "2023",
+      "field": "INTEREST_EXPENSES",
+      "source": {
+        "page": 14,
+        "heading": "Demonstração Individual dos Resultados por Naturezas",
+        "row_label": "Juros e gastos similares suportados",
+        "column_label": "2023",
+        "raw_value_text": null
+      },
+      "confidence": 0.9
+    },
+    {
+      "statement": "PL",
+      "period_key": "2023",
+      "field": "INTEREST_INCOME",
+      "source": {
+        "page": 14,
+        "heading": "Demonstração Individual dos Resultados por Naturezas",
+        "row_label": "Juros e rendimentos similares obtidos",
+        "column_label": "2023",
+        "raw_value_text": null
+      },
+      "confidence": 0.9
+    },
+    {
+      "statement": "PL",
+      "period_key": "2023",
+      "field": "PROVISION_FOR_TAXES",
+      "source": {
+        "page": 14,
+        "heading": "Demonstração Individual dos Resultados por Naturezas",
+        "row_label": "Imposto sobre o rendimento do período",
+        "column_label": "2023",
+        "raw_value_text": null
+      },
+      "confidence": 0.9
+    },
+    {
+      "statement": "BS",
+      "period_key": "2024",
+      "field": "CASH",
+      "source": {
+        "page": 15,
+        "heading": "Balanço Individual",
+        "row_label": "Caixa e depósitos Bancários",
+        "column_label": "31/12/2024",
+        "raw_value_text": null
+      },
+      "confidence": 0.92
+    },
+    {
+      "statement": "BS",
+      "period_key": "2024",
+      "field": "ACCOUNTS_RECEIVABLE",
+      "source": {
+        "page": 15,
+        "heading": "Balanço Individual",
+        "row_label": "Créditos a receber; Clientes; Estado e outros Entes Públicos; Outros Créditos a receber; Diferimentos",
+        "column_label": "31/12/2024",
+        "raw_value_text": null
+      },
+      "confidence": 0.92
+    },
+    {
+      "statement": "BS",
+      "period_key": "2024",
+      "field": "INVENTORIES",
+      "source": {
+        "page": 15,
+        "heading": "Balanço Individual",
+        "row_label": "Inventários",
+        "column_label": "31/12/2024",
+        "raw_value_text": null
+      },
+      "confidence": 0.92
+    },
+    {
+      "statement": "BS",
+      "period_key": "2024",
+      "field": "PROPERTY_PLANTS_AND_EQUIPMENT",
+      "source": {
+        "page": 15,
+        "heading": "Balanço Individual",
+        "row_label": "Ativos Fixos Tangíveis; Ativos Intangíveis; Participações Financeiras; Outros Investimentos Financeiros",
+        "column_label": "31/12/2024",
+        "raw_value_text": null
+      },
+      "confidence": 0.92
+    },
+    {
+      "statement": "BS",
+      "period_key": "2024",
+      "field": "ACCOUNTS_PAYABLE",
+      "source": {
+        "page": 15,
+        "heading": "Balanço Individual",
+        "row_label": "Fornecedores; Estado e outros entes públicos; Outras Dívidas a pagar",
+        "column_label": "31/12/2024",
+        "raw_value_text": null
+      },
+      "confidence": 0.92
+    },
+    {
+      "statement": "BS",
+      "period_key": "2024",
+      "field": "REVOLVING_CREDIT_LINE",
+      "source": {
+        "page": 15,
+        "heading": "Balanço Individual",
+        "row_label": "Financiamentos obtidos (Passivo corrente)",
+        "column_label": "31/12/2024",
+        "raw_value_text": null
+      },
+      "confidence": 0.92
+    },
+    {
+      "statement": "BS",
+      "period_key": "2024",
+      "field": "LONG_TERM_DEBTS",
+      "source": {
+        "page": 15,
+        "heading": "Balanço Individual",
+        "row_label": "Total do passivo não corrente",
+        "column_label": "31/12/2024",
+        "raw_value_text": null
+      },
+      "confidence": 0.92
+    },
+    {
+      "statement": "BS",
+      "period_key": "2024",
+      "field": "COMMON_EQUITY",
+      "source": {
+        "page": 15,
+        "heading": "Balanço Individual",
+        "row_label": "Capital subscrito",
+        "column_label": "31/12/2024",
+        "raw_value_text": null
+      },
+      "confidence": 0.92
+    },
+    {
+      "statement": "BS",
+      "period_key": "2024",
+      "field": "RETAINED_EARNINGS",
+      "source": {
+        "page": 15,
+        "heading": "Balanço Individual",
+        "row_label": "Reservas legais; Outras reservas; Resultados transitados; Ajustamentos; Resultado do período",
+        "column_label": "31/12/2024",
+        "raw_value_text": null
+      },
+      "confidence": 0.92
+    },
+    {
+      "statement": "BS",
+      "period_key": "2023",
+      "field": "CASH",
+      "source": {
+        "page": 15,
+        "heading": "Balanço Individual",
+        "row_label": "Caixa e depósitos Bancários",
+        "column_label": "31/12/2023",
+        "raw_value_text": null
+      },
+      "confidence": 0.92
+    },
+    {
+      "statement": "BS",
+      "period_key": "2023",
+      "field": "ACCOUNTS_RECEIVABLE",
+      "source": {
+        "page": 15,
+        "heading": "Balanço Individual",
+        "row_label": "Créditos a receber; Clientes; Estado e outros Entes Públicos; Outros Créditos a receber; Diferimentos",
+        "column_label": "31/12/2023",
+        "raw_value_text": null
+      },
+      "confidence": 0.92
+    },
+    {
+      "statement": "BS",
+      "period_key": "2023",
+      "field": "INVENTORIES",
+      "source": {
+        "page": 15,
+        "heading": "Balanço Individual",
+        "row_label": "Inventários",
+        "column_label": "31/12/2023",
+        "raw_value_text": null
+      },
+      "confidence": 0.92
+    },
+    {
+      "statement": "BS",
+      "period_key": "2023",
+      "field": "PROPERTY_PLANTS_AND_EQUIPMENT",
+      "source": {
+        "page": 15,
+        "heading": "Balanço Individual",
+        "row_label": "Ativos Fixos Tangíveis; Ativos Intangíveis; Participações Financeiras; Outros Investimentos Financeiros",
+        "column_label": "31/12/2023",
+        "raw_value_text": null
+      },
+      "confidence": 0.92
+    },
+    {
+      "statement": "BS",
+      "period_key": "2023",
+      "field": "ACCOUNTS_PAYABLE",
+      "source": {
+        "page": 15,
+        "heading": "Balanço Individual",
+        "row_label": "Fornecedores; Estado e outros entes públicos; Outras Dívidas a pagar",
+        "column_label": "31/12/2023",
+        "raw_value_text": null
+      },
+      "confidence": 0.92
+    },
+    {
+      "statement": "BS",
+      "period_key": "2023",
+      "field": "REVOLVING_CREDIT_LINE",
+      "source": {
+        "page": 15,
+        "heading": "Balanço Individual",
+        "row_label": "Financiamentos obtidos (Passivo corrente)",
+        "column_label": "31/12/2023",
+        "raw_value_text": null
+      },
+      "confidence": 0.92
+    },
+    {
+      "statement": "BS",
+      "period_key": "2023",
+      "field": "LONG_TERM_DEBTS",
+      "source": {
+        "page": 15,
+        "heading": "Balanço Individual",
+        "row_label": "Total do passivo não corrente",
+        "column_label": "31/12/2023",
+        "raw_value_text": null
+      },
+      "confidence": 0.92
+    },
+    {
+      "statement": "BS",
+      "period_key": "2023",
+      "field": "COMMON_EQUITY",
+      "source": {
+        "page": 15,
+        "heading": "Balanço Individual",
+        "row_label": "Capital subscrito",
+        "column_label": "31/12/2023",
+        "raw_value_text": null
+      },
+      "confidence": 0.92
+    },
+    {
+      "statement": "BS",
+      "period_key": "2023",
+      "field": "RETAINED_EARNINGS",
+      "source": {
+        "page": 15,
+        "heading": "Balanço Individual",
+        "row_label": "Reservas legais; Outras reservas; Resultados transitados; Ajustamentos; Resultado do período",
+        "column_label": "31/12/2023",
+        "raw_value_text": null
+      },
+      "confidence": 0.92
+    }
+  ],
+  "cross_period_checks": {
+    "pl_years_available": [
+      "2024",
+      "2023"
+    ],
+    "bs_years_available": [
+      "2024",
+      "2023"
+    ],
+    "missing_periods_between_min_max": [],
+    "warnings": []
+  },
+  "warnings": [],
+  "errors": []
+}

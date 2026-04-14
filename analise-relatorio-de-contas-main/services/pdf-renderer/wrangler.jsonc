@@ -1,0 +1,26 @@
+{
+  "name": "pdf-renderer",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-02-18",
+  "containers": [
+    {
+      "class_name": "PdfRenderer",
+      "max_instances": 5,
+      "image": "./Dockerfile"
+    }
+  ],
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "PDF_RENDERER",
+        "class_name": "PdfRenderer"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["PdfRenderer"]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1772878582515,
+      "tag": "0000_harsh_abomination",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1772988031429,
+      "tag": "0001_volatile_sugar_man",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1772992353069,
+      "tag": "0002_friendly_christian_walker",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1772994841883,
+      "tag": "0003_third_epoch",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1773006227312,
+      "tag": "0004_third_the_enforcers",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1773178826232,
+      "tag": "0005_bouncy_nuke",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1775920374693,
+      "tag": "0006_true_may_parker",
+      "breakpoints": true
+    }
+  ]
+}

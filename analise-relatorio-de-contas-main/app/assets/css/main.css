@@ -1,0 +1,134 @@
+@import 'tailwindcss';
+@import 'vue-sonner/style.css';
+
+/* Force Tailwind v4 to generate sonner toast utility classes.
+   These classes are in a JS object literal so the JIT scanner misses them. */
+@source inline("group-[.toaster]:bg-background group-[.toaster]:text-foreground group-[.toaster]:border-border group-[.toaster]:shadow-lg group-[.toast]:text-muted-foreground group-[.toast]:bg-primary group-[.toast]:text-primary-foreground group-[.toast]:bg-muted group-[.toast]:text-muted-foreground");
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Typography */
+  --font-sans: 'DM Sans', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: 'DM Mono', 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Brand colors — indigo blue + slate */
+  --color-brand-50: oklch(97% 0.01 245);
+  --color-brand-100: oklch(93% 0.03 245);
+  --color-brand-200: oklch(87% 0.06 245);
+  --color-brand-300: oklch(75% 0.09 245);
+  --color-brand-400: oklch(62% 0.13 245);
+  --color-brand-500: oklch(52% 0.15 245);
+  --color-brand-600: oklch(44% 0.14 245);
+  --color-brand-700: oklch(36% 0.12 245);
+  --color-brand-800: oklch(28% 0.09 245);
+  --color-brand-900: oklch(22% 0.06 245);
+
+  --color-accent-50: oklch(97% 0.02 245);
+  --color-accent-100: oklch(93% 0.04 245);
+  --color-accent-200: oklch(87% 0.07 245);
+  --color-accent-300: oklch(78% 0.1 245);
+  --color-accent-400: oklch(70% 0.13 245);
+  --color-accent-500: oklch(60% 0.16 245);
+  --color-accent-600: oklch(50% 0.14 245);
+  --color-accent-700: oklch(42% 0.12 245);
+
+  --radius: 0.5rem;
+
+  /* Semantic colors — light mode defaults */
+  --color-background: oklch(98.5% 0.002 245);
+  --color-foreground: oklch(22% 0.02 245);
+  --color-muted: oklch(95% 0.005 245);
+  --color-muted-foreground: oklch(50% 0.02 245);
+  --color-border: oklch(90% 0.01 245);
+  --color-input: oklch(90% 0.01 245);
+  --color-ring: oklch(52% 0.15 245);
+  --color-primary: oklch(36% 0.12 245);
+  --color-primary-foreground: oklch(100% 0 0);
+  --color-secondary: oklch(95% 0.005 245);
+  --color-secondary-foreground: oklch(22% 0.02 245);
+  --color-accent: oklch(60% 0.16 245);
+  --color-accent-foreground: oklch(100% 0 0);
+  --color-destructive: oklch(57% 0.2 25);
+  --color-destructive-foreground: oklch(100% 0 0);
+  --color-success: oklch(60% 0.18 145);
+  --color-success-foreground: oklch(100% 0 0);
+  --color-card: oklch(100% 0 0);
+  --color-card-foreground: oklch(22% 0.02 245);
+  --color-popover: oklch(100% 0 0);
+  --color-popover-foreground: oklch(22% 0.02 245);
+}
+
+/* Dark mode tokens */
+/* Indigo-tinted dark */
+.dark {
+  --color-background: oklch(16% 0.02 245);
+  --color-foreground: oklch(92% 0.005 245);
+  --color-muted: oklch(22% 0.02 245);
+  --color-muted-foreground: oklch(62% 0.015 245);
+  --color-border: oklch(28% 0.02 245);
+  --color-input: oklch(25% 0.02 245);
+  --color-ring: oklch(60% 0.16 245);
+
+  --color-primary: oklch(60% 0.16 245);
+  --color-primary-foreground: oklch(16% 0.02 245);
+  --color-secondary: oklch(24% 0.02 245);
+  --color-secondary-foreground: oklch(92% 0.005 245);
+  --color-accent: oklch(60% 0.16 245);
+  --color-accent-foreground: oklch(16% 0.02 245);
+
+  --color-destructive: oklch(60% 0.2 25);
+  --color-destructive-foreground: oklch(100% 0 0);
+  --color-success: oklch(65% 0.18 145);
+  --color-success-foreground: oklch(100% 0 0);
+
+  --color-card: oklch(20% 0.02 245);
+  --color-card-foreground: oklch(92% 0.005 245);
+  --color-popover: oklch(20% 0.02 245);
+  --color-popover-foreground: oklch(92% 0.005 245);
+}
+
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-border, currentColor);
+  }
+}
+
+button,
+[role='button'],
+a {
+  cursor: pointer;
+}
+
+/* Disable view transition animation on the header */
+::view-transition-group(header),
+::view-transition-old(header),
+::view-transition-new(header) {
+  animation: none;
+}
+
+/* Unovis/nuxt-charts: style crosshair and grid lines */
+:root {
+  --vis-crosshair-line-stroke-color: transparent;
+  --vis-crosshair-circle-stroke-color: var(--color-border);
+  --vis-axis-grid-color: oklch(90% 0 0);
+  --vis-axis-tick-label-color: oklch(55% 0 0);
+  --vis-dark-axis-grid-color: oklch(30% 0.01 260);
+  --vis-dark-axis-tick-color: oklch(40% 0.01 260);
+  --vis-dark-axis-tick-label-color: oklch(60% 0.01 260);
+  --vis-dark-axis-label-color: oklch(65% 0.01 260);
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
